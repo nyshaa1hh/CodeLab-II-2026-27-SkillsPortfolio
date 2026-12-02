@@ -1,0 +1,82 @@
+[
+  {
+    "code": 1345,
+    "name": "John Curry",
+    "coursework1": 8,
+    "coursework2": 15,
+    "coursework3": 7,
+    "exam": 45
+  },
+  {
+    "code": 2345,
+    "name": "Sam Sturtivant",
+    "coursework1": 14,
+    "coursework2": 15,
+    "coursework3": 14,
+    "exam": 77
+  },
+  {
+    "code": 9876,
+    "name": "Lee Scott",
+    "coursework1": 17,
+    "coursework2": 11,
+    "coursework3": 16,
+    "exam": 99
+  },
+  {
+    "code": 3724,
+    "name": "Matt Thompson",
+    "coursework1": 19,
+    "coursework2": 11,
+    "coursework3": 15,
+    "exam": 81
+  },
+  {
+    "code": 1212,
+    "name": "Ron Herrema",
+    "coursework1": 14,
+    "coursework2": 17,
+    "coursework3": 18,
+    "exam": 66
+  },
+  {
+    "code": 8439,
+    "name": "Jake Hobbs",
+    "coursework1": 10,
+    "coursework2": 11,
+    "coursework3": 10,
+    "exam": 43
+  },
+  {
+    "code": 2344,
+    "name": "Jo Hyde",
+    "coursework1": 6,
+    "coursework2": 15,
+    "coursework3": 10,
+    "exam": 55
+  },
+  {
+    "code": 9384,
+    "name": "Gareth Southgate",
+    "coursework1": 5,
+    "coursework2": 6,
+    "coursework3": 8,
+    "exam": 33
+  },
+  {
+    "code": 8327,
+    "name": "Alan Shearer",
+    "coursework1": 20,
+    "coursework2": 20,
+    "coursework3": 20,
+    "exam": 100
+  },
+  {
+    "code": 2983,
+    "name": "Les Ferdinand",
+    "coursework1": 15,
+    "coursework2": 17,
+    "coursework3": 18,
+    "exam": 92
+  }
+]
